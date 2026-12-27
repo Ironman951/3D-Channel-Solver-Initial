@@ -1,1 +1,1 @@
-# Channel-Solver
+# Initial-Channel-Solver
